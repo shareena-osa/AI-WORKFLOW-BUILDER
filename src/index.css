@@ -1,0 +1,25 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  body {
+    @apply font-sans text-slate-800 antialiased bg-slate-50;
+  }
+}
+
+.react-flow__node {
+  @apply shadow-lg rounded-lg border-0;
+}
+
+.react-flow__handle {
+  @apply w-3 h-3 bg-slate-400;
+}
+
+/* Custom Grid Background Pattern */
+.bg-grid-pattern {
+  background-image: radial-gradient(#cbd5e1 1px, transparent 1px);
+  background-size: 20px 20px;
+}
